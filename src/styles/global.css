@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #07080f;
+  color: #ffffff;
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+.app {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+/* 舞台始终保持 16:9，内部逻辑坐标固定 1920×1080 */
+.stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+
+.stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
