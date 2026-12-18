@@ -1,8 +1,9 @@
 {
-  "name": "lyric-player",
+  "name": "lyric-vinyl",
   "version": "0.1.0",
   "private": true,
-  "description": "歌词 MVP 播放器 - 单曲工作台与成品视频导出",
+  "description": "LyricVinyl · 歌词黑胶播放器 —— 本地音乐 + LRC 歌词一键合成成品歌词视频",
+  "license": "GPL-3.0-only",
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "vite",
