@@ -5,6 +5,7 @@ release/
 out/
 .vite/
 .trae/
+.trae-html-share-packages/
 *.log
 *.tmp
 *.temp
