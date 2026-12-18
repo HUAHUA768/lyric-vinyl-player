@@ -1,0 +1,33 @@
+node_modules/
+dist/
+dist-electron/
+release/
+out/
+.vite/
+.trae/
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 导出产物与临时渲染帧
+export/
+exports/
+render-tmp/
+*.raw
+
+# 本地用户素材（体积大，不入库）
+media/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.mp4
+*.mov
+*.webm
+
+# 打包内置的 ffmpeg 二进制
+vendor/ffmpeg/
